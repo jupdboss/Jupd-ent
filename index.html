@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0b0a">
+<meta name="description" content="주PD엔터 — 방구석 숨은 고수들이 다시 무대에 서는 이유. 베이스 정지선, 기타 유종우, 드럼 닉스, 그리고 프로듀서 주PD. 2027년 1월, 활동을 시작합니다.">
+<!-- Open Graph · 카카오톡·인스타 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="주PD엔터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="주PD엔터 — 무대는, 늦게 서는 사람에게도 열립니다">
+<meta property="og:description" content="방구석 숨은 고수들이 다시 무대에 서는 이유. 베이스 정지선, 기타 유종우, 드럼 닉스, 그리고 프로듀서 주PD. 2027년 1월, 활동을 시작합니다.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="주PD엔터 — 무대는, 늦게 서는 사람에게도 열립니다">
+<meta name="twitter:description" content="방구석 숨은 고수들이 다시 무대에 서는 이유. 베이스 정지선, 기타 유종우, 드럼 닉스, 그리고 프로듀서 주PD. 2027년 1월, 활동을 시작합니다.">
+<title>주PD엔터</title>
+<!-- 웹폰트 (브라우저 전용 로드 — 미니앱은 네트워크가 막혀 있어 폰트 이름만 지정) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+/* ═════════════ base ═════════════ */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#0c0b0a;
+  --bg2:#12100d;
+  --bg3:#191510;
+  --paper:#f4efe3;
+  --paper2:#e9e2d2;
+  --txt:#f0e9db;
+  --txt2:#cfc5b2;
+  --mute:#988e7c;
+  --ink:#191510;
+  --line:rgba(240,233,219,.14);
+  --line-s:rgba(240,233,219,.26);
+  --ink-line:rgba(25,21,16,.16);
+  --amber:#e0a53f;
+  --amber-d:#8a5a12;
+  --verm:#b8543a;
+  --f-body:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-disp:Hahmlet,"Nanum Myeongjo",Georgia,serif;
+  --f-serif:Hahmlet,"Nanum Myeongjo",Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-cond:"Barlow Condensed","JetBrains Mono",Pretendard,sans-serif;
+  --maxw:1080px;
+  color-scheme:dark;
+}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--txt);
+  font-family:var(--f-body);
+  font-size:16px;
+  line-height:1.72;
+  letter-spacing:-.01em;
+  overflow-x:hidden;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.4;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
+  mix-blend-mode:overlay;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:1}
+.mono{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.latin{font-family:var(--f-cond);letter-spacing:.1em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ═════════════ topbar ═════════════ */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:rgba(12,11,10,.88);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.brand{display:flex;align-items:baseline;gap:9px;min-width:0;flex:0 0 auto}
+.brand b{font-family:var(--f-disp);font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.brand span{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.18em;color:var(--mute);white-space:nowrap}
+.nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.13em;text-decoration:none;
+  color:var(--mute);padding:8px 9px;white-space:nowrap;border-radius:2px;
+}
+.nav a i{font-style:normal;color:rgba(152,142,124,.6);margin-right:5px}
+.nav a:hover{color:var(--txt)}
+.nav a.on{color:var(--amber)}
+.nav a.on i{color:rgba(224,165,63,.6)}
+@media (max-width:560px){
+  .topbar .wrap{gap:10px}
+  .brand span{display:none}
+  .brand b{font-size:16.5px}
+  .nav a{font-size:9.5px;letter-spacing:.1em;padding:8px 7px}
+}
+@media (max-width:400px){.nav a i{display:none}}
+
+/* ═════════════ marquee ═════════════ */
+.marquee{border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden;position:relative;z-index:1}
+.mq-in{display:flex;width:max-content;animation:marq 54s linear infinite}
+.mq-in:hover{animation-play-state:paused}
+.mq-set{display:flex;align-items:center}
+.mq-set span{
+  font-family:var(--f-serif);font-size:12.5px;letter-spacing:.02em;
+  color:#a99d88;padding:11px 0 11px 20px;white-space:nowrap;
+}
+.mq-set span::after{content:"·";color:var(--amber);margin-left:20px;font-size:14px}
+@keyframes marq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ═════════════ hero ═════════════ */
+.hero{padding:54px 0 10px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;left:50%;top:-45%;width:130vw;max-width:1100px;height:1100px;
+  transform:translateX(-50%);
+  background:radial-gradient(circle at 50% 40%,rgba(224,165,63,.14),rgba(224,165,63,0) 60%);
+  pointer-events:none;z-index:0;
+}
+.hero-grid{display:grid;gap:36px}
+@media (min-width:920px){
+  .hero-grid{grid-template-columns:1.32fr .82fr;gap:52px;align-items:start}
+}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:22px}
+.eyebrow .tag{
+  font-family:var(--f-mono);font-size:9px;letter-spacing:.2em;color:var(--ink);
+  background:var(--amber);padding:4px 8px;border-radius:1px;
+}
+.eyebrow .txt{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.16em;color:var(--mute)}
+h1{
+  font-family:var(--f-disp);font-weight:800;
+  font-size:clamp(32px,8.6vw,60px);line-height:1.28;letter-spacing:-.035em;
+  text-wrap:balance;
+}
+h1 em{font-style:normal;color:var(--amber)}
+.lede{margin-top:22px;max-width:44ch;color:var(--txt2);font-size:15px;line-height:1.85}
+.lede b{color:var(--txt);font-weight:600}
+
+.hmeta{display:grid;grid-template-columns:1fr;gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.hmeta div{padding:12px 0;border-bottom:1px solid var(--line);display:block}
+.hmeta dt{font-family:var(--f-mono);font-size:9px;letter-spacing:.16em;color:var(--mute);margin-bottom:4px}
+.hmeta dd{font-size:13.5px;color:#e2d9c7;line-height:1.5}
+@media (min-width:560px){
+  .hmeta{grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+  .hmeta div{border-bottom:0;border-right:1px solid var(--line);padding:13px 14px 13px 0}
+  .hmeta div+div{padding-left:16px}
+  .hmeta div:last-child{border-right:0}
+}
+
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;padding:14px 20px;border:1px solid var(--line-s);
+  font-size:13.5px;font-weight:600;letter-spacing:-.01em;text-decoration:none;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn .arw{font-family:var(--f-mono);font-size:11px;letter-spacing:0}
+.btn.primary{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.btn.primary:hover{background:#f0bb5c}
+.btn.ghost{background:transparent;color:var(--txt)}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+
+/* hero poster */
+.poster{
+  border:1px solid var(--line-s);background:var(--bg2);padding:22px 20px 20px;
+  position:relative;overflow:hidden;
+}
+.poster::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 95% 85% at 50% 0%,rgba(224,165,63,.22),rgba(224,165,63,0) 72%);
+  pointer-events:none;
+}
+.poster .plabel{position:relative;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.22em;color:var(--amber)}
+.poster ul{position:relative;margin-top:14px;border-top:1px solid var(--line)}
+.poster li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line)}
+.poster li b{font-family:var(--f-disp);font-weight:700;font-size:21px;letter-spacing:-.015em}
+.poster li span{font-family:var(--f-mono);font-size:9px;letter-spacing:.13em;color:var(--mute);text-align:right;line-height:1.5}
+.poster .pfoot{position:relative;padding-top:14px;font-size:12.5px;line-height:1.65;color:var(--txt2)}
+.poster .pfoot b{color:var(--amber);font-weight:600}
+.poster .pbadge{
+  position:relative;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line);
+  font-family:var(--f-mono);font-size:8px;letter-spacing:.1em;line-height:1.75;color:var(--mute);
+}
+.poster .pbadge b{color:var(--amber);font-weight:500;letter-spacing:.14em}
+
+/* ═════════════ sections ═════════════ */
+section{position:relative;z-index:1}
+.sec{padding:74px 0 10px;scroll-margin-top:72px}
+.sec-head{display:grid;gap:16px;margin-bottom:34px}
+.sec-no{display:flex;align-items:center;gap:12px}
+.sec-no .n{font-family:var(--f-cond);font-size:13px;letter-spacing:.24em;color:var(--amber);font-weight:600}
+.sec-no .bar{height:1px;flex:1;background:var(--line)}
+.sec-no .en{font-family:var(--f-mono);font-size:9px;letter-spacing:.2em;color:var(--mute)}
+h2{font-family:var(--f-disp);font-weight:700;font-size:clamp(25px,6vw,39px);line-height:1.36;letter-spacing:-.03em;text-wrap:balance}
+h2 em{font-style:normal;color:var(--amber)}
+h3{font-family:var(--f-disp);font-weight:700;letter-spacing:-.02em}
+.sec-lede{color:var(--txt2);font-size:14.5px;max-width:54ch;line-height:1.8}
+.sec-lede b{color:var(--txt);font-weight:600}
+
+/* ═════════════ 01 story ═════════════ */
+.story{display:grid;gap:26px}
+@media (min-width:920px){
+  .story{grid-template-columns:190px 1fr;gap:46px;align-items:start}
+  .story-side{position:sticky;top:92px}
+}
+.story-side .k{font-family:var(--f-mono);font-size:9px;letter-spacing:.2em;color:var(--amber)}
+.story-side h4{font-family:var(--f-disp);font-weight:700;font-size:19px;margin-top:8px;line-height:1.4}
+.story-side p{font-size:11.5px;color:var(--mute);line-height:1.7;margin-top:8px}
+.story-body{max-width:64ch}
+.story-body p{
+  font-family:var(--f-serif);font-weight:400;
+  font-size:16px;line-height:2.05;color:#ddd4c3;letter-spacing:-.005em;
+}
+.story-body p+p{margin-top:18px}
+.story-body p b{color:#f7f0e2;font-weight:600}
+.story-body p.open{
+  font-size:17px;line-height:2;color:#efe6d4;
+  padding-left:15px;border-left:1px solid rgba(224,165,63,.55);
+}
+.story-body p.open b{color:var(--amber);font-weight:600}
+.story-body .aside-line{
+  margin-top:20px;padding-left:14px;border-left:1px solid rgba(224,165,63,.5);
+  font-family:var(--f-serif);font-size:14px;line-height:1.9;color:#b8ae9a;
+}
+blockquote{
+  margin:30px 0;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  font-family:var(--f-disp);font-weight:600;font-size:clamp(19px,4.6vw,25px);
+  line-height:1.65;letter-spacing:-.02em;color:#f8f1e4;text-wrap:balance;
+}
+blockquote span{display:block;margin-top:12px;font-family:var(--f-mono);font-size:9px;letter-spacing:.2em;color:var(--amber);font-weight:400}
+/* video card */
+.vcard{
+  display:grid;grid-template-columns:112px 1fr;gap:0;text-decoration:none;
+  border:1px solid var(--line-s);background:var(--bg2);margin:26px 0 4px;
+  transition:border-color .2s,background .2s;
+}
+@media (min-width:640px){.vcard{grid-template-columns:180px 1fr}}
+.vcard:hover{border-color:rgba(224,165,63,.55);background:#17130e}
+.vthumb{
+  position:relative;min-height:100%;display:grid;place-items:center;
+  background:radial-gradient(120% 120% at 30% 20%,#3a2f1d 0%,#191510 60%,#100e0c 100%);
+  border-right:1px solid var(--line);
+}
+.vthumb::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 2px,transparent 2px 6px);
+  opacity:.5;
+}
+.vplay{
+  position:relative;z-index:1;width:42px;height:42px;border-radius:50%;
+  background:var(--amber);display:grid;place-items:center;
+}
+.vplay::after{content:"";width:0;height:0;border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.vtext{padding:16px 15px;display:grid;gap:5px;align-content:center}
+.vtext .mono{color:var(--amber);font-size:8.5px}
+.vtext b{font-family:var(--f-disp);font-weight:700;font-size:16px;line-height:1.45;letter-spacing:-.02em;color:var(--txt)}
+.vtext small{font-size:11.5px;color:var(--mute);line-height:1.6}
+.vtext .go{font-family:var(--f-mono);font-size:9px;letter-spacing:.14em;color:var(--txt2);margin-top:4px}
+
+/* ═════════════ 02 sound ═════════════ */
+.movements{display:grid;gap:0;border-top:1px solid var(--line)}
+.mv{display:grid;gap:18px;padding:30px 0 34px;border-bottom:1px solid var(--line)}
+@media (min-width:860px){.mv{grid-template-columns:150px 1fr;gap:38px}}
+.mv-mark{display:flex;align-items:baseline;gap:10px}
+.mv-mark .rn{font-family:var(--f-disp);font-size:34px;font-weight:600;color:rgba(224,165,63,.9);line-height:1}
+.mv-mark .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.2em;color:var(--mute);line-height:1.6}
+.mv h3{font-size:clamp(20px,4.6vw,27px);line-height:1.5;color:#f8f1e4}
+.mv h3 em{font-style:normal;color:var(--amber)}
+.mv-txt{font-family:var(--f-serif);font-size:15.5px;line-height:2;color:#d6ccba;margin-top:14px;max-width:58ch}
+.mv-txt b{color:#f4ecdd;font-weight:600}
+.mv-spec{display:grid;gap:0;margin-top:18px;border-top:1px dashed var(--line);max-width:58ch}
+@media (min-width:1024px){
+  .mv > div:last-child{display:grid;grid-template-columns:1fr 252px;column-gap:40px;align-items:start}
+  .mv h3{grid-column:1/-1}
+  .mv-txt{grid-column:1;max-width:none;margin-top:10px}
+  .mv-spec{grid-column:2;margin-top:12px;max-width:none}
+}
+.mv-spec div{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.mv-spec dt{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.13em;color:var(--mute);padding-top:4px}
+.mv-spec dd{font-size:12.8px;color:#e2d9c7;line-height:1.55}
+.mv-spec dd b{color:#fff;font-weight:600}
+
+.wave{display:block;width:100%;height:44px;margin:8px 0 -6px;opacity:.6}
+.now-note{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;
+  margin-top:26px;padding:16px 16px;border:1px solid var(--line);
+  background:linear-gradient(90deg,rgba(224,165,63,.09),rgba(224,165,63,0));
+}
+.now-note .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(224,165,63,.14);flex:0 0 auto}
+.now-note p{font-family:var(--f-serif);font-size:13.8px;line-height:1.8;color:#ddd4c3}
+.now-note p b{color:#f8f1e4;font-weight:600}
+
+.ident{display:grid;gap:9px;margin-top:26px}
+.ident p{padding:13px 16px 14px;border:1px solid var(--line);background:linear-gradient(90deg,rgba(224,165,63,.08),rgba(224,165,63,0));font-family:var(--f-serif);font-size:14px;line-height:1.8;color:#d6ccba}
+.ident p .k{display:block;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.16em;color:var(--amber);margin-bottom:4px}
+.ident p b{color:#f8f1e4;font-weight:600}
+
+.stages{margin-top:34px}
+.stages .h{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.stages .h h3{font-size:17px}
+.stages .h .bar{height:1px;flex:1;background:var(--line)}
+.stages .h .mono{color:var(--mute);font-size:8.5px}
+.st-table{width:100%;border-collapse:collapse;font-size:12.8px}
+.st-table th{
+  text-align:left;font-family:var(--f-mono);font-size:8px;letter-spacing:.14em;color:var(--mute);
+  font-weight:400;padding:9px 10px 9px 0;border-bottom:1px solid var(--line-s);
+}
+.st-table td{padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--txt2);line-height:1.55}
+.st-table td:first-child{color:#f4ecdd;font-weight:600;white-space:nowrap}
+.st-table td:nth-child(2){font-family:var(--f-mono);font-size:10.5px;color:var(--amber);white-space:nowrap;letter-spacing:.02em}
+.st-sum{margin:0 0 12px;padding:12px 14px;border:1px solid var(--line);background:linear-gradient(90deg,rgba(224,165,63,.09),rgba(224,165,63,0));font-family:var(--f-serif);font-size:13.8px;line-height:1.75;color:#ddd4c3}
+.st-sum b{color:#f8f1e4;font-weight:600}
+
+/* ═════════════ 03 season ═════════════ */
+.season-grid{display:grid;gap:10px}
+@media (min-width:720px){.season-grid{grid-template-columns:repeat(3,1fr);gap:14px}}
+.s-card{
+  border:1px solid var(--line);background:linear-gradient(155deg,rgba(224,165,63,.09),rgba(224,165,63,0) 62%),var(--bg2);
+  padding:17px 16px 16px;position:relative;min-width:0;
+}
+.s-card .s-k{font-family:var(--f-mono);font-size:8px;letter-spacing:.2em;color:var(--amber)}
+.s-card .s-num{
+  display:block;font-family:var(--f-disp);font-weight:700;font-size:clamp(30px,7.4vw,46px);
+  line-height:1.12;letter-spacing:-.03em;color:#f8f1e4;margin-top:10px;
+}
+.s-card .s-num small{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--amber);margin-left:4px;font-weight:400}
+.s-card p{font-size:12.8px;color:var(--txt2);line-height:1.65;margin-top:5px}
+.season-cols{display:grid;gap:24px;margin-top:28px}
+@media (min-width:880px){.season-cols{grid-template-columns:1.12fr .88fr;gap:32px;align-items:start}}
+.s-block{border-top:1px solid var(--line);min-width:0}
+.s-h{display:flex;align-items:center;gap:12px;padding:16px 0 4px}
+.s-h h3{font-size:18px}
+.s-h .mono{color:var(--mute);font-size:8.5px;margin-left:auto}
+.j-list li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
+.j-no{font-family:var(--f-cond);font-size:12px;letter-spacing:.16em;color:var(--amber);padding-top:3px}
+.j-list b{display:block;font-family:var(--f-disp);font-size:15.5px;font-weight:700;line-height:1.45;color:#f4ecdd;letter-spacing:-.02em}
+.j-list p{font-size:12.5px;color:var(--txt2);line-height:1.65;margin-top:3px}
+.partner{
+  border:1px solid var(--line-s);background:var(--bg2);padding:20px 18px 20px;
+  position:relative;overflow:hidden;min-width:0;
+}
+.partner::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 90% 85% at 100% 0%,rgba(224,165,63,.2),rgba(224,165,63,0) 70%);
+}
+.partner .p-k{position:relative;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.22em;color:var(--amber)}
+.partner .p-badge{
+  position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+  padding:6px 10px;border:1px solid rgba(224,165,63,.45);background:rgba(224,165,63,.1);
+  font-size:11.5px;font-weight:600;color:#f4ecdd;letter-spacing:-.01em;line-height:1.4;
+}
+.partner .p-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 3px rgba(224,165,63,.16);flex:0 0 auto}
+.partner h3{position:relative;font-size:23px;line-height:1.35;color:#f8f1e4;margin-top:14px}
+.partner h3 span{display:block;font-family:var(--f-cond);font-size:11px;letter-spacing:.2em;color:var(--mute);font-weight:400;margin-top:4px}
+.partner p{position:relative;font-family:var(--f-serif);font-size:13.8px;line-height:1.9;color:#d6ccba;margin-top:12px}
+.partner .p-addr{position:relative;font-family:var(--f-body);font-size:11.8px;line-height:1.65;color:var(--txt2);margin-top:14px;letter-spacing:-.01em}
+.partner .p-map,.songset .p-map{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;margin-top:12px;padding:11px 16px;
+  border:1px solid rgba(224,165,63,.5);background:rgba(224,165,63,.12);
+  font-size:13px;font-weight:600;letter-spacing:-.01em;color:#f8f1e4;text-decoration:none;
+  transition:background .2s,border-color .2s;
+}
+.partner .p-map:hover,.songset .p-map:hover{background:rgba(224,165,63,.24);border-color:rgba(224,165,63,.85)}
+.partner .p-map span,.songset .p-map span{font-family:var(--f-mono);font-size:11px}
+
+/* ═════════════ 04 members ═════════════ */
+.members{display:grid;gap:18px}
+@media (min-width:720px){.members{grid-template-columns:1fr 1fr;gap:22px}}
+.mem{
+  background:var(--paper);color:var(--ink);display:flex;flex-direction:column;
+  box-shadow:0 20px 44px rgba(0,0,0,.46);position:relative;overflow:hidden;
+}
+.mem-photo{
+  position:relative;padding:16px 14px 0;min-height:224px;
+  display:flex;align-items:flex-end;justify-content:center;overflow:hidden;
+  background:linear-gradient(180deg,#100e0c 0%,#1b1710 52%,#3b2e1c 88%,#4d3c25 100%);
+}
+.mem-photo::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 80% 70% at 50% 96%,rgba(224,165,63,.22),rgba(224,165,63,0) 72%);
+}
+.mem-photo img{
+  position:relative;z-index:1;width:auto;max-width:100%;max-height:236px;
+  filter:contrast(1.03) saturate(1.02);transform:translateY(3px) rotate(-1.4deg);
+}
+.mem:nth-child(2n) .mem-photo img{transform:translateY(3px) rotate(1.2deg)}
+.mem-photo .idx{position:absolute;left:13px;top:11px;z-index:2;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.16em;color:rgba(224,165,63,.9)}
+.mem-photo .inst{position:absolute;right:13px;top:11px;z-index:2;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.16em;color:rgba(240,233,219,.45)}
+.mem-body{padding:16px 17px 18px;display:flex;flex-direction:column;flex:1 1 auto}
+.mem h3{font-size:26px;line-height:1.25}
+.mem .sub{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.14em;color:rgba(25,21,16,.52);margin-top:3px}
+.mem .line{
+  font-family:var(--f-disp);font-weight:600;font-size:14px;line-height:1.6;color:var(--amber-d);
+  margin:13px 0 12px;padding-left:12px;border-left:2px solid rgba(224,165,63,.85);
+}
+.mem .mtext{font-family:var(--f-serif);font-size:13.6px;line-height:1.92;color:rgba(25,21,16,.82)}
+.mem .pts{margin-top:14px;border-top:1px solid var(--ink-line);padding-top:11px;display:grid;gap:5px}
+.mem .pts li{font-size:12.2px;line-height:1.55;color:rgba(25,21,16,.76);padding-left:12px;position:relative}
+.mem .pts li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:1px;background:rgba(25,21,16,.45)}
+.mem .pts li b{color:var(--ink);font-weight:700}
+.mem .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:12px}
+.mem .tags span{font-family:var(--f-mono);font-size:8px;letter-spacing:.06em;color:rgba(25,21,16,.55);background:rgba(25,21,16,.06);padding:2px 6px;border-radius:1px}
+
+.invite{margin-top:34px;border:1px dashed var(--line-s);padding:26px 20px 24px;position:relative;overflow:hidden}
+.invite::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 90% at 92% 8%,rgba(224,165,63,.15),rgba(224,165,63,0) 70%);pointer-events:none;
+}
+.invite .k{position:relative;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.22em;color:var(--amber)}
+.invite h3{position:relative;font-size:clamp(21px,5vw,28px);margin-top:10px;line-height:1.5;color:#f8f1e4}
+.invite h3 em{font-style:normal;color:var(--amber)}
+.invite>.sub{position:relative;margin-top:8px;font-size:13.5px;color:var(--txt2)}
+.invite>.sub b{color:#f4ecdd;font-weight:600}
+.inv-grid{position:relative;display:grid;gap:0;margin-top:20px;border-top:1px solid var(--line)}
+@media (min-width:680px){.inv-grid{grid-template-columns:1fr 1fr;column-gap:26px}}
+.inv-grid>div{padding:14px 0;border-bottom:1px solid var(--line)}
+.inv-grid b{display:block;font-family:var(--f-disp);font-size:16.5px;font-weight:700;color:#f4ecdd}
+.inv-grid p{font-size:12.8px;color:var(--txt2);line-height:1.7;margin-top:4px}
+.inv-grid p strong{color:#f4ecdd;font-weight:600}
+.inv-top{display:flex;align-items:center;flex-wrap:wrap;gap:7px 9px}
+.inv-tag{
+  font-family:var(--f-mono);font-size:8px;letter-spacing:.11em;color:var(--ink);
+  background:var(--amber);padding:2px 6px;border-radius:1px;line-height:1.5;white-space:nowrap;
+}
+.inv-tag.dim{color:var(--txt2);background:transparent;border:1px solid var(--line-s)}
+.inv-req{margin-top:8px;display:grid;gap:4px}
+.inv-req li{font-size:12.2px;color:#e2d9c7;line-height:1.6;padding-left:13px;position:relative}
+.inv-req li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:rgba(224,165,63,.8)}
+.invite .inv-line{
+  position:relative;margin-top:20px;font-family:var(--f-serif);font-size:15px;
+  line-height:1.85;color:#e6ddcb;
+}
+.invite .cta-row{margin-top:20px}
+
+/* 1월 보컬 모집곡 */
+.songset{position:relative;margin-top:20px;padding:14px 15px 15px;border:1px solid var(--line-s);background:rgba(224,165,63,.07)}
+.songset .k{display:block;font-family:var(--f-mono);font-size:8.5px;letter-spacing:.2em;color:var(--amber)}
+.songset-list{margin-top:8px;display:grid}
+.songset-list li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;column-gap:10px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.songset-list li:first-child{border-top:0;padding-top:6px}
+.songset-list li:last-child{padding-bottom:2px}
+.songset-list .no{font-family:var(--f-cond);font-size:11.5px;letter-spacing:.14em;color:var(--amber)}
+.songset-list b{display:block;font-family:var(--f-disp);font-size:18px;font-weight:700;line-height:1.4;color:#f8f1e4;letter-spacing:-.01em}
+.songset-list small{display:block;font-family:var(--f-body);font-size:11.8px;line-height:1.55;color:var(--txt2);margin-top:1px}
+.songset-list .p-map{margin-top:0;padding:8px 12px;font-size:12.5px;white-space:nowrap;align-self:center}
+.songset-list .p-map:active{background:rgba(224,165,63,.3);border-color:rgba(224,165,63,.95)}
+
+/* ═════════════ 05 contact (paper) ═════════════ */
+.band{background:var(--paper);color:var(--ink);margin-top:76px;padding:64px 0 44px;position:relative;z-index:1;scroll-margin-top:56px}
+.band::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23p)' opacity='.06'/%3E%3C/svg%3E");
+}
+.band .wrap{position:relative;z-index:1}
+.band .sec-no .n{color:var(--verm)}
+.band .sec-no .bar{background:var(--ink-line)}
+.band .sec-no .en{color:rgba(25,21,16,.5)}
+.band h2 em{color:var(--verm)}
+.band .sec-lede{color:rgba(25,21,16,.74)}
+.band .sec-lede b{color:var(--ink)}
+
+.reach{display:grid;gap:0;border:1px solid var(--ink-line);margin-bottom:30px}
+.reach div{padding:11px 13px;border-bottom:1px solid var(--ink-line);display:grid;grid-template-columns:66px 1fr;gap:10px;align-items:baseline}
+.reach div:last-child{border-bottom:0}
+.reach dt{font-family:var(--f-mono);font-size:8px;letter-spacing:.14em;color:rgba(25,21,16,.55)}
+.reach dd{font-size:12.5px;color:rgba(25,21,16,.85);line-height:1.55}
+.reach dd a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(25,21,16,.35);font-weight:600}
+.reach dd b{font-weight:600}
+
+.biz-layout{display:grid;gap:0}
+@media (min-width:900px){.biz-layout{grid-template-columns:1fr .78fr;gap:30px;align-items:start}}
+
+.biz-tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--ink-line);min-width:0;scrollbar-width:none}
+.biz-tabs::-webkit-scrollbar{display:none}
+@media (max-width:599px){
+  .biz-tabs{flex-wrap:wrap;overflow:visible;border-bottom:0}
+  .biz-tabs button{flex:1 1 48%;justify-content:flex-start;padding:10px 9px 9px;font-size:12px;border-bottom:2px solid var(--ink-line)}
+  .biz-tabs button[aria-selected="true"]{border-bottom-color:var(--verm)}
+}
+.biz-tabs button{
+  flex:0 0 auto;padding:12px 12px 10px;font-size:12.5px;font-weight:600;color:rgba(25,21,16,.55);
+  border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;display:flex;align-items:center;gap:6px;
+}
+.biz-tabs button i{font-style:normal;font-family:var(--f-mono);font-size:8px;letter-spacing:.1em;opacity:.6}
+.biz-tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--verm)}
+.biz-tabs button[aria-selected="true"] i{opacity:1;color:var(--verm)}
+.biz-panel{border:1px solid var(--ink-line);border-top:0;padding:20px 15px 18px;background:rgba(255,253,247,.55)}
+.bp-lead{font-size:13.5px;line-height:1.75;color:rgba(25,21,16,.8);margin-bottom:16px}
+.bp-lead b{color:var(--ink);font-weight:700}
+.offers{display:grid;gap:9px;margin-bottom:16px}
+.offer{border:1px solid var(--ink-line);background:#fffdf7;padding:12px 13px;display:grid;gap:5px}
+.offer .ot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.offer .ot b{font-size:13px;font-weight:700;letter-spacing:-.01em}
+.offer .ot .mono{font-size:8px;color:rgba(25,21,16,.45);letter-spacing:.1em}
+.offer p{font-size:11.9px;line-height:1.6;color:rgba(25,21,16,.72)}
+.offer p em{font-style:normal;font-weight:700;color:rgba(25,21,16,.92)}
+.band .songset{margin-top:12px;padding:11px 12px 12px;border-color:rgba(25,21,16,.14);background:rgba(224,165,63,.1)}
+.band .songset .k{color:var(--amber-d)}
+.band .songset-list{margin-top:4px}
+.band .songset-list li{border-top-color:rgba(25,21,16,.12);padding:9px 0}
+.band .songset-list li:first-child{padding-top:4px}
+.band .songset-list li:last-child{padding-bottom:0}
+.band .songset-list .no{color:var(--amber-d)}
+.band .songset-list b{color:var(--ink);font-size:14.5px}
+.band .songset-list small{color:rgba(25,21,16,.66);font-size:11.2px}
+.band .songset-list .p-map{margin-top:0;padding:8px 11px;font-size:12px}
+.band .songset-list .p-map:active{background:rgba(224,165,63,.42);border-color:var(--ink)}
+.band .p-map{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;margin-top:10px;padding:10px 15px;
+  border:1px solid var(--amber-d);background:rgba(224,165,63,.18);
+  font-size:12.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink);text-decoration:none;
+  transition:background .2s,border-color .2s;
+}
+.band .p-map:hover{background:rgba(224,165,63,.34);border-color:var(--ink)}
+.band .p-map span{font-family:var(--f-mono);font-size:11px}
+.conds h4{font-family:var(--f-mono);font-size:8px;letter-spacing:.14em;color:rgba(25,21,16,.5);margin-bottom:7px}
+.conds ul{display:grid;gap:5px}
+.conds li{font-size:11.9px;color:rgba(25,21,16,.78);padding-left:17px;position:relative;line-height:1.6}
+.conds li::before{content:"–";position:absolute;left:0;color:rgba(25,21,16,.32)}
+.tip{margin-top:16px;border:1px solid var(--ink-line);background:rgba(25,21,16,.035);padding:13px 13px 14px}
+.tip h4{font-family:var(--f-mono);font-size:8px;letter-spacing:.14em;color:var(--verm);margin-bottom:8px}
+.tip ul{display:grid;gap:5px}
+.tip li{font-size:11.9px;line-height:1.6;color:rgba(25,21,16,.74);padding-left:12px;position:relative}
+.tip li::before{content:"·";position:absolute;left:2px;color:rgba(25,21,16,.4);font-weight:700}
+
+/* form */
+.form-wrap{border:1px solid var(--ink-line);background:#fffdf7;margin-top:22px}
+@media (min-width:900px){.form-wrap{margin-top:0;position:sticky;top:86px}}
+.form-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:13px 14px;border-bottom:1px solid var(--ink-line);background:rgba(25,21,16,.04)}
+.form-head b{font-size:13.5px;letter-spacing:-.02em}
+.form-head .mono{font-size:8px;color:rgba(25,21,16,.5);letter-spacing:.13em}
+.form-body{padding:14px}
+.fsel{margin-bottom:14px}
+.fsel .lab{font-family:var(--f-mono);font-size:8px;letter-spacing:.13em;color:rgba(25,21,16,.55);margin-bottom:7px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  position:relative;display:inline-flex;align-items:center;font-size:11.5px;line-height:1.4;
+  border:1px solid rgba(25,21,16,.22);background:#fff;color:rgba(25,21,16,.8);
+  padding:6px 10px;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s,color .15s;
+}
+.chip input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.chip:has(input:checked),.chip.on{background:#191510;border-color:#191510;color:#f6f1e6}
+.fields{display:grid;gap:11px}
+@media (min-width:520px){.fields{grid-template-columns:1fr 1fr}.field.wide{grid-column:1/-1}}
+.field{display:grid;gap:5px}
+.field label{font-family:var(--f-mono);font-size:8px;letter-spacing:.12em;color:rgba(25,21,16,.55)}
+.field input,.field textarea{
+  width:100%;font:inherit;font-size:13px;color:var(--ink);
+  border:1px solid rgba(25,21,16,.2);background:#fff;padding:10px 11px;border-radius:2px;
+  -webkit-appearance:none;appearance:none;
+}
+.field textarea{resize:vertical;min-height:96px;line-height:1.65}
+.field input::placeholder,.field textarea::placeholder{color:rgba(25,21,16,.32)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.acts{display:flex;gap:8px;margin-top:13px}
+.fbtn{
+  flex:1;padding:12px 10px;font-size:13px;font-weight:700;letter-spacing:-.01em;
+  border:1px solid var(--ink);background:var(--ink);color:#f6f1e6;border-radius:2px;
+  transition:background .18s,color .18s;
+}
+.fbtn:hover{background:#322b20}
+.fbtn.alt{background:transparent;color:var(--ink);border-color:rgba(25,21,16,.34)}
+.fbtn.alt:hover{background:rgba(25,21,16,.06)}
+.status{font-size:11.5px;line-height:1.55;color:rgba(25,21,16,.6);margin-top:9px;min-height:0}
+.status.ok{color:#2f6b3a}
+.status.warn{color:#a8402a}
+
+.receipt{margin-top:16px;border-top:1px solid var(--ink-line);padding-top:12px}
+.receipt .rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
+.receipt .rh b{font-family:var(--f-mono);font-size:8px;letter-spacing:.16em;color:rgba(25,21,16,.55);font-weight:500}
+.receipt .rh span{font-family:var(--f-mono);font-size:8px;letter-spacing:.1em;color:rgba(25,21,16,.4)}
+#rcptBody{
+  font-family:var(--f-mono);font-size:11px;line-height:1.85;color:rgba(25,21,16,.85);
+  white-space:pre-wrap;word-break:break-word;margin:0;
+  background:rgba(25,21,16,.04);border:1px dashed rgba(25,21,16,.2);padding:11px;border-radius:2px;
+  max-height:260px;overflow:auto;
+}
+#rcptBody.empty{color:rgba(25,21,16,.42);font-family:var(--f-body)}
+.rcpt-hint{font-size:10.5px;color:rgba(25,21,16,.5);line-height:1.55;margin-top:7px}
+.rcpt-hint b{color:rgba(25,21,16,.72)}
+.receipt .rf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:9px}
+.receipt .rf .mono{font-size:8px;letter-spacing:.1em;color:rgba(25,21,16,.45)}
+.receipt .rf button{
+  font-family:var(--f-mono);font-size:8.5px;letter-spacing:.14em;color:var(--ink);
+  border:1px solid rgba(25,21,16,.3);padding:6px 10px;border-radius:2px;
+}
+.receipt .rf button:hover{background:rgba(25,21,16,.06)}
+
+.fnote-line{font-size:11.5px;color:rgba(25,21,16,.58);margin-top:24px;line-height:1.7}
+.fnote-line b{color:rgba(25,21,16,.8)}
+
+/* email contact */
+.mailcopy{
+  display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0;margin:0;
+  font:inherit;color:inherit;background:none;border:0;text-align:left;cursor:pointer;vertical-align:baseline;
+}
+.mailcopy b{font-weight:700;border-bottom:1px solid rgba(25,21,16,.4);line-height:1.45;transition:color .15s,border-color .15s}
+.mailcopy .cp{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;
+  font-family:var(--f-mono);font-size:8px;letter-spacing:.08em;line-height:1;font-weight:500;
+  padding:5px 7px;border:1px solid rgba(25,21,16,.35);border-radius:2px;color:rgba(25,21,16,.72);
+  transition:background .15s,border-color .15s,color .15s;
+}
+.mailcopy:hover b,.mailcopy:active b{color:var(--verm);border-bottom-color:var(--verm)}
+.mailcopy:hover .cp,.mailcopy:active .cp{background:var(--verm);border-color:var(--verm);color:#fffdf7}
+.mailcopy.done .cp{background:var(--ink);border-color:var(--ink);color:#f6f1e6}
+.reach .mailcopy{font-size:12.5px;line-height:1.5}
+.reach .reach-sub::before{content:" · ";color:rgba(25,21,16,.45)}
+@media (max-width:599px){
+  .reach .reach-sub{display:block}
+  .reach .reach-sub::before{content:none}
+}
+.mailtag{
+  display:inline-block;margin-left:7px;padding:2px 6px;border-radius:1px;
+  background:rgba(184,84,58,.12);color:var(--verm);
+  font-family:var(--f-body);font-size:10px;font-weight:700;line-height:1.5;letter-spacing:-.01em;white-space:nowrap;vertical-align:middle;
+}
+.fnote-line .mailcopy{font-size:11.5px;min-height:44px;margin:-12px 0}
+.fcol .mailcopy{font-size:12px;color:var(--txt2);min-height:44px;margin:-12px 0}
+.fcol .mailcopy b{border-bottom:1px solid rgba(240,233,219,.3)}
+.fcol .mailcopy .cp{border-color:rgba(240,233,219,.3);color:var(--txt2)}
+.fcol .mailcopy:hover b,.fcol .mailcopy:active b{color:var(--amber);border-bottom-color:var(--amber)}
+.fcol .mailcopy:hover .cp,.fcol .mailcopy:active .cp{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+
+.mailbtn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;min-height:48px;margin-top:8px;padding:12px 12px;
+  border:1px solid var(--ink);border-radius:2px;background:var(--amber);color:var(--ink);
+  font-size:13.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;
+  transition:background .18s;
+}
+.mailbtn:hover{background:#f0bb5c}
+.mailbtn:active{transform:translateY(1px)}
+.mailbtn span{font-family:var(--f-mono);font-size:12px;letter-spacing:0}
+.mailhint{font-size:10.5px;line-height:1.55;color:rgba(25,21,16,.56);margin-top:6px}
+.mailhint b{color:rgba(25,21,16,.78)}
+
+.toast{
+  position:fixed;left:50%;bottom:calc(70px + env(safe-area-inset-bottom));z-index:60;
+  transform:translate(-50%,12px);opacity:0;pointer-events:none;
+  max-width:calc(100vw - 32px);padding:11px 18px;border-radius:999px;
+  border:1px solid rgba(224,165,63,.7);background:#1b160f;color:#f8f1e4;
+  font-size:13px;font-weight:600;line-height:1.4;letter-spacing:-.01em;text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);transition:opacity .2s,transform .2s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast b{color:var(--amber);font-weight:700}
+@media (min-width:900px){.toast{bottom:28px}}
+
+/* ═════════════ footer ═════════════ */
+footer{padding:60px 0 96px;border-top:1px solid var(--line);background:var(--bg2);position:relative;z-index:1}
+.closing{
+  font-family:var(--f-disp);font-weight:600;font-size:clamp(19px,4.6vw,28px);line-height:1.6;
+  color:#f6efe2;max-width:22ch;text-wrap:balance;
+}
+.closing b{color:var(--amber);font-weight:600}
+.fbrand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.fbrand b{font-family:var(--f-disp);font-weight:800;font-size:17px}
+.fbrand span{font-family:var(--f-mono);font-size:8px;letter-spacing:.18em;color:var(--mute)}
+.fcol{display:grid;gap:6px;margin-top:12px}
+.fcol span{font-size:12px;color:var(--mute);line-height:1.7}
+.fcol span b{color:var(--txt2);font-weight:600}
+.fcol a{color:var(--txt2);text-decoration:none;border-bottom:1px solid rgba(240,233,219,.3)}
+
+/* mobile bar */
+.mobilebar{
+  position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;gap:0;
+  background:rgba(12,11,10,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.mobilebar a{
+  flex:1;text-align:center;text-decoration:none;font-size:12.5px;font-weight:600;
+  padding:13px 8px;color:var(--txt);
+}
+.mobilebar a+a{border-left:1px solid var(--line)}
+.mobilebar a.primary{background:var(--amber);color:var(--ink)}
+.mobilebar .mono{font-size:9px;letter-spacing:0}
+@media (min-width:900px){.mobilebar{display:none}footer{padding-bottom:60px}}
+</style>
+</head>
+<body>
+
+<!-- ═════════ topbar ═════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <b>주PD엔터</b>
+      <span>BAND &amp; STORY · SEOUL</span>
+    </div>
+    <nav class="nav" aria-label="섹션 이동">
+      <a href="#story"><i>01</i>스토리</a>
+      <a href="#sound"><i>02</i>사운드</a>
+      <a href="#season"><i>03</i>계획</a>
+      <a href="#members"><i>04</i>멤버</a>
+      <a href="#contact"><i>05</i>문의</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ═════════ marquee ═════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-in">
+    <div class="mq-set">
+      <span>스물다섯 해, 한 자루의 베이스</span>
+      <span>잉베이의 속주를 쫓던 밤</span>
+      <span>무산된 앨범, 그리고 남은 증명</span>
+      <span>방구석에서 시작된 세 사람</span>
+      <span>어쿠스틱블루 MOU · 주PD 공동 합주 지원</span>
+      <span>2027년 1월, 활동 시작</span>
+    </div>
+    <div class="mq-set">
+      <span>스물다섯 해, 한 자루의 베이스</span>
+      <span>잉베이의 속주를 쫓던 밤</span>
+      <span>무산된 앨범, 그리고 남은 증명</span>
+      <span>방구석에서 시작된 세 사람</span>
+      <span>어쿠스틱블루 MOU · 주PD 공동 합주 지원</span>
+      <span>2027년 1월, 활동 시작</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ hero ═════════ -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="tag">주PD엔터 · 2027</span>
+        <span class="txt">방구석 숨은 고수들을 찾아 나선 사람들</span>
+      </div>
+      <h1>무대는,<br><em>늦게 서는 사람</em>에게도<br>열립니다.</h1>
+      <p class="lede">
+        베이스 스물다섯 해, 드럼 외길, 속주를 쫓던 기타.
+        세 사람은 각자의 방에서 오래 연습해 왔습니다.
+        <b>주PD엔터</b>는 그 연습이 무대가 되도록, 곁에서 판을 까는 사람들입니다.
+      </p>
+
+      <dl class="hmeta">
+        <div><dt>우리</dt><dd>베이스·기타·드럼, 세 사람</dd></div>
+        <div><dt>곁에</dt><dd>프로듀서 주PD</dd></div>
+        <div><dt>시작</dt><dd>2027년 1월 · 서울</dd></div>
+      </dl>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#story">우리 이야기 읽기 <span class="arw">→</span></a>
+        <a class="btn ghost" href="#contact">함께할 무대 문의</a>
+      </div>
+    </div>
+
+    <aside class="poster" aria-label="라인업">
+      <span class="plabel">LINE-UP · 2027</span>
+      <ul>
+        <li><b>정지선</b><span>BASS<br>25년</span></li>
+        <li><b>유종우</b><span>GUITAR<br>속주</span></li>
+        <li><b>닉스</b><span>DRUMS<br>외길</span></li>
+      </ul>
+      <p class="pfoot">그리고 무대 밖의 한 사람 — <b>주PD</b><br>음악에만 몰입할 수 있는 판을 만듭니다.</p>
+      <p class="pbadge"><b>HOME PARTNER</b> · 어쿠스틱블루(Acoustic Blue)<br>MOU 체결 · 주PD × 어쿠스틱블루 합주 지원</p>
+    </aside>
+  </div>
+</header>
+
+<!-- ═════════ 01 우리 이야기 ═════════ -->
+<section class="sec" id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no"><span class="n">01</span><span class="bar"></span><span class="en">Our Story</span></div>
+      <h2>방구석 숨은 고수들이,<br><em>다시 무대에 서는 이유</em></h2>
+      <p class="sec-lede">잘하는 사람은 많습니다. 그런데 그 잘함이 무대까지 오지 못하는 경우가 더 많습니다. 이 이야기는 그 사이를 잇는 사람의 기록입니다.</p>
+    </div>
+
+    <div class="story">
+      <div class="story-side">
+        <span class="k">PROLOGUE</span>
+        <h4>주PD의 사연</h4>
+        <p>1,000만 원으로 시작한 3년,<br>그리고 그 뒤의 10년.</p>
+      </div>
+
+      <div class="story-body">
+        <p class="open">
+          <b>스물몇 살, 자본금은 1,000만 원이었습니다.</b> 3년 뒤 그 회사의 매출은 80억이 되었습니다.
+          그녀는 스스로를 창업가라고 부르기보다, 좋은 사람을 찾아다니는 사람이라고 말합니다.
+          이력서에는 적히지 않는 사람들의 손을 잡고, 그 사람들이 일할 수 있는 판을 만드는 일.
+        </p>
+        <p>
+          그로부터 10년. 핵심 멤버의 잘못된 판단 하나로 사업은 처참하게 무너졌습니다.
+          오래 쌓아 올린 것들이 하루아침에 사라지는 것을, 지켜봐야 했습니다.
+        </p>
+        <p>
+          그런데 이상하게도, 그 자리에 남은 것이 있었습니다.
+          작은 새싹이 큰 나무가 될 것을 알아보는 눈. 키워내는 동안 버텨내는 끈기.
+          그리고 사람을 보는 눈이었습니다.
+        </p>
+
+        <a class="vcard" href="https://youtu.be/kW8E4IeYx3Q?si=e7SX4Fo_6FH6t2A4" target="_blank" rel="noopener">
+          <span class="vthumb"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext">
+            <span class="mono">HUMAN STORY · 22MIN</span>
+            <b>주PD의 숨은 정체</b>
+            <small>자본금 1,000만 원으로 시작해 연매출 80억을 만든 사람의 하루</small>
+            <span class="go">유튜브에서 보기 →</span>
+          </span>
+        </a>
+
+        <blockquote>
+          큰 나무가 될 작은 새싹은,<br>늘 조용한 곳에 있었습니다.
+          <span>— 주PD</span>
+        </blockquote>
+
+        <p>
+          조금 더 단단해진 그녀는 다시 방구석 숨은 고수들을 찾아 나섰습니다.
+          화려한 이력서를 가진 사람이 아니라, 오래 손에서 놓지 않은 사람들.
+          무대에 서고 싶었지만, 서지 못했던 사람들.
+        </p>
+        <p>
+          그렇게 어느 무대에서 세 사람을 만났습니다. 어딘가 엉성하고 수더분한,
+          첫인상만으로는 고수라고 믿기 어려운 세 사람.
+          그런데 그들의 연주를 듣던 순간, 오래 잊고 있던 무언가가 심장을 두드렸습니다.
+        </p>
+
+        <blockquote>
+          이 가능성에,<br>용기를 주고 싶다.
+          <span>— 그날의 메모</span>
+        </blockquote>
+
+        <p>
+          이들에게 필요한 것은 무엇일까. 재능도, 의지도 이미 충분했습니다.
+          없던 것은 하나였습니다. <b>음악에만 몰입할 수 있는 구조.</b>
+          연습이 무대가 되고, 무대가 다음 곡이 되는 흐름.
+          주PD엔터는 그 흐름을 만드는 사람들입니다.
+        </p>
+        <p>
+          그래서 이 페이지에는 계획서 대신 사연을 적었습니다.
+          숫자는, 뒤에서 따라올 것입니다.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ 02 우리 소리 ═════════ -->
+<section class="sec" id="sound">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no"><span class="n">02</span><span class="bar"></span><span class="en">Our Sound</span></div>
+      <h2>클래식 메탈, 그리고<br><em>그 위에 얹히는 목소리</em></h2>
+      <p class="sec-lede">클래식에 메탈의 정서를 불어넣는 클래식 메탈(네오클래시컬 메탈). 세 사람이 먼저 서는 소리와, 그 위에 누군가의 목소리가 얹히는 소리 — 우리는 두 가지를 함께 연주합니다.</p>
+    </div>
+
+    <div class="movements">
+      <div class="mv">
+        <div class="mv-mark"><span class="rn">I</span><span class="lb">INSTRUMENTAL</span></div>
+        <div>
+          <h3>보컬이 없어도, <em>노래는 섭니다</em></h3>
+          <p class="mv-txt">
+            잉베이 말름스틴의 곡들에서 출발했습니다. 클래식에 메탈의 정서를 불어넣는 네오클래시컬 메탈 —
+            클래식의 선율에 빠른 속주와 한 번도 멈추지 않는 리듬을 얹은 소리입니다.
+            화려함을 위한 화려함이 아니라, 세 사람이 서로의 소리를 듣고 밀어주는 밀도입니다.
+            기타가 선율을 이끌고, 베이스가 바닥을 단단히 받치고, 드럼이 문을 엽니다.
+          </p>
+          <dl class="mv-spec">
+            <div><dt>편성</dt><dd>베이스 · 기타 · 드럼 <span style="color:var(--mute)">삼인 그대로</span></dd></div>
+            <div><dt>건반</dt><dd>상시 모집 중 (반주 트랙 병행)</dd></div>
+            <div><dt>결</dt><dd>클래식 메탈 (네오클래시컬 메탈)</dd></div>
+            <div><dt>듣는 맛</dt><dd>속주와 리프가 주고받는 대화</dd></div>
+            <div><dt>어울리는 자리</dt><dd>클럽 · 라이브 · 메탈 페스티벌</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="mv">
+        <div class="mv-mark"><span class="rn">II</span><span class="lb">WITH A VOICE</span></div>
+        <div>
+          <h3>목소리가 얹히면, <em>곡이 이야기가 됩니다</em></h3>
+          <p class="mv-txt">
+            클래식 메탈을 축으로, 장르를 가리지 않은 자작곡들. 이제 그 곡들에 한 사람의 목소리가 얹힙니다.
+            먼저 객원 보컬로 함께 합주하고 무대를 맞춰 본 뒤, 호흡이 잘 맞는 목소리와 오래 함께하려 합니다.
+            누군가의 사연을 대신 노래하는 일은, 그 사연을 아는 사람만 할 수 있으니까요.
+          </p>
+          <dl class="mv-spec">
+            <div><dt>편성</dt><dd>세 사람 + <b>정규 보컬</b> <span style="color:var(--mute)">모집 중</span></dd></div>
+            <div><dt>결</dt><dd>클래식 메탈 · 장르불문</dd></div>
+            <div><dt>듣는 맛</dt><dd>가사가 또렷하게 들리는 편곡</dd></div>
+            <div><dt>어울리는 자리</dt><dd>행사 · 무대 · 드라마와 영상</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <div class="ident">
+      <p><span class="k">ON STAGE · 무대의 정체성</span>클래식에 메탈의 정서를 불어넣는 <b>클래식 메탈</b> — 우리가 무대에서 지키는 고유의 결입니다.</p>
+      <p><span class="k">SONGWRITING · 작곡의 정체성</span>무대의 결은 클래식 메탈로 두고, 작곡은 그와 별도로 <b>장르불문</b> — 한 장르에 갇히지 않고 <b>다양한 결의 자작곡</b>을 자유롭게 써 나갑니다.</p>
+    </div>
+
+    <svg class="wave" viewBox="0 0 600 44" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 22 L18 22 24 8 30 36 36 14 42 30 48 22 L70 22 76 4 82 40 88 12 94 32 100 22 L130 22 136 10 142 34 148 16 154 28 160 22 L196 22 202 6 208 38 214 14 220 30 226 22 L252 22 258 12 264 32 270 18 276 26 282 22 L320 22 326 2 332 42 338 10 344 34 350 22 L380 22 386 14 392 30 398 18 404 26 410 22 L446 22 452 8 458 36 464 16 470 28 476 22 L510 22 516 4 522 40 528 12 534 32 540 22 L572 22 578 16 584 28 590 20 596 24 600 22"
+        fill="none" stroke="rgba(224,165,63,.75)" stroke-width="1.2" stroke-linejoin="round"/>
+    </svg>
+
+    <div class="now-note">
+      <span class="dot" aria-hidden="true"></span>
+      <p>지금은 <b>첫 곡을 만드는 중</b>입니다. 2027년 1월부터 활동을 본격 시작합니다.</p>
+    </div>
+
+    <div class="stages">
+      <div class="h"><h3>무대 구성</h3><span class="bar"></span><span class="mono">By Stage</span></div>
+      <p class="st-sum"><b>총 30~40분 무대 셋업</b> — 잉베이 말름스틴 커버 <b>2~3곡</b> + 자작곡·연주곡 <b>3~4곡</b> + 앙코르 <b>1곡</b></p>
+      <table class="st-table">
+        <thead><tr><th>자리</th><th>길이</th><th>구성</th></tr></thead>
+        <tbody>
+          <tr><td>클럽 · 라이브</td><td>30~40분</td><td>네오클래시컬 메탈 인스트루멘탈 중심, 앙코르 포함</td></tr>
+          <tr><td>행사 · 기업</td><td>20~30분</td><td>클래식 메탈·장르불문 자작곡 중심, 인스트루멘탈 세트로도 가능</td></tr>
+          <tr><td>촬영 · 숏폼</td><td>15~45초</td><td>리프·속주·솔로 하이라이트 단위</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ 03 2027 계획 ═════════ -->
+<section class="sec" id="season">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no"><span class="n">03</span><span class="bar"></span><span class="en">2027 Season</span></div>
+      <h2>2027년 1월,<br><em>본격적인 활동</em>이 시작됩니다</h2>
+      <p class="sec-lede">한 해 동안 만들 곡과 부를 곡을 먼저 정해 두었습니다. 세 사람은 1월부터 합주와 녹음, 무대 준비를 한 걸음씩 이어 갑니다.</p>
+    </div>
+
+    <div class="season-grid">
+      <div class="s-card">
+        <span class="s-k">START · 2027</span>
+        <b class="s-num">1<small>월</small></b>
+        <p>활동 본격 시작 — 합주와 제작, 무대 준비를 1월부터</p>
+      </div>
+      <div class="s-card">
+        <span class="s-k">ORIGINAL</span>
+        <b class="s-num">6~8<small>곡</small></b>
+        <p>연간 자작곡 제작 목표 — 한 장르에 갇히지 않고 다양한 결의 곡을 직접 써, 음원과 무대로</p>
+      </div>
+      <div class="s-card">
+        <span class="s-k">COVER</span>
+        <b class="s-num">2~3<small>곡</small></b>
+        <p>잉베이 말름스틴(Yngwie Malmsteen) 커버 — 유종우의 시작이었던 그 속주</p>
+      </div>
+    </div>
+
+    <div class="season-cols">
+      <div class="s-block">
+        <div class="s-h"><h3>1월의 실행 항목</h3><span class="mono">January</span></div>
+        <ol class="j-list">
+          <li><span class="j-no">01</span><div><b>팀명 확정</b><p>무대에 설 팀의 이름을 정합니다.</p></div></li>
+          <li><span class="j-no">02</span><div><b>자작곡 방향성 · 커버 선곡</b><p>자작곡은 무대의 색과 별개로 한 장르에 갇히지 않고 다양한 결로 써 나가며, 잉베이 말름스틴 커버 2~3곡을 고릅니다.</p></div></li>
+          <li><span class="j-no">03</span><div><b>라이브 사운드 · 인이어 클릭 세팅</b><p>안정적인 합주·무대를 위한 클릭 트랙과 모니터링을 세팅합니다.</p></div></li>
+          <li><span class="j-no">04</span><div><b>공연 셋업 리스트</b><p>총 30~40분 무대 셋업에 맞춰 악기·앰프·이펙터·인이어까지, 무대에 오르기 위한 장비 목록을 정리합니다.</p></div></li>
+          <li><span class="j-no">05</span><div><b>객원 보컬 합주 테스트</b><p>먼저 객원 보컬로 호흡을 맞춰 보고, 정규 보컬 합류 여부를 정합니다.</p></div></li>
+        </ol>
+      </div>
+
+      <aside class="partner" aria-label="합주실 파트너">
+        <span class="p-k">HOME · PARTNER</span>
+        <div class="p-badge">MOU 체결 · 주PD × 어쿠스틱블루 공동 지원</div>
+        <h3>어쿠스틱블루<span>ACOUSTIC BLUE</span></h3>
+        <p>어쿠스틱블루와 업무협약(MOU)을 맺고, 주PD와 어쿠스틱블루가 1년간 합주비를 함께 지원합니다. 합주 자리 걱정 없이 연습과 제작에 집중할 수 있는 환경을 마련했습니다.</p>
+        <p class="p-addr">서울 성동구 광나루로 279 지하 1층 (성수역 2번 출구 도보 약 10분 · 매일 10:00~23:00)</p>
+        <a class="p-map" href="https://naver.me/57pMd91h" target="_blank" rel="noopener noreferrer">지도 바로가기 <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ 04 멤버 ═════════ -->
+<section class="sec" id="members">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no"><span class="n">04</span><span class="bar"></span><span class="en">Members</span></div>
+      <h2>세 사람, 그리고<br><em>그 곁의 한 사람</em></h2>
+      <p class="sec-lede">무대에 서는 세 사람과, 그들이 음악에만 집중할 수 있도록 무대 밖을 맡는 한 사람.</p>
+    </div>
+
+    <div class="members">
+      <article class="mem">
+        <div class="mem-photo">
+          <span class="idx">01 / BASS</span><span class="inst">만 44세</span>
+          <img src="sticker_jiseon.png" alt="베이스 정지선" loading="lazy">
+        </div>
+        <div class="mem-body">
+          <h3>정지선</h3>
+          <p class="sub">BASS · 곡의 뼈대를 세우는 사람</p>
+          <p class="line">그 시간만큼은, 자신을 돌볼 수 있었으니까.</p>
+          <p class="mtext">
+            스물다섯 해 동안 같은 베이스 한 자루를 썼습니다.
+            “악기 탓 하지 말 것, 손가락을 탓할 것.” 단호하게 말하던 그도, 사실은 꿈같은 악기를 사고 싶었습니다.
+            오랜 세월 가족을 돌보며 힘든 시간을 지나면서도, 마음이 답답할 때마다 그는 베이스를 집어 들었습니다.
+            그 세월이 그를 방구석 숨은 고수로 만들었습니다.
+          </p>
+          <ul class="pts">
+            <li>리프로 곡의 뼈대를 세우는 <b>베이시스트</b></li>
+            <li>무대에서 무아지경이 되는 연주 — <b>‘베토벤 접신’</b></li>
+            <li>수더분한 웃음, 카메라 앞에서 가장 편한 사람</li>
+          </ul>
+          <div class="tags"><span>#25년</span><span>#리프</span><span>#베토벤접신</span></div>
+        </div>
+      </article>
+
+      <article class="mem">
+        <div class="mem-photo">
+          <span class="idx">02 / GUITAR</span><span class="inst">속주</span>
+          <img src="sticker_jongwoo.png" alt="기타 유종우" loading="lazy">
+        </div>
+        <div class="mem-body">
+          <h3>유종우</h3>
+          <p class="sub">GUITAR · 사운드를 설계하는 사람</p>
+          <p class="line">이제 나아가 볼까. 조금, 용기가 납니다.</p>
+          <p class="mtext">
+            스무 살 무렵, 잉베이 말름스틴의 속주를 그대로 따라 하던 청년이 있었습니다.
+            사람들은 잘한다고 환호했지만, 정작 그의 마음은 어딘가 답답했습니다.
+            “내 음악생활의 길은 무엇인가. 제대로 가고 있는 건가.”
+            어디로 가야 할지 어지러운 때, 형들을 만났습니다.
+            한 번도 가보지 않은 길이지만 — 이제 나아가 볼까.
+          </p>
+          <ul class="pts">
+            <li>네오클래시컬 메탈 <b>속주와 솔로</b></li>
+            <li>톤을 설계하고 장비를 설명하는 <b>기타리스트</b></li>
+            <li>동두천 락페스티벌 <b>최고 기타리스트상</b></li>
+          </ul>
+          <div class="tags"><span>#속주</span><span>#톤메이킹</span><span>#용기</span></div>
+        </div>
+      </article>
+
+      <article class="mem">
+        <div class="mem-photo">
+          <span class="idx">03 / DRUMS</span><span class="inst">외길</span>
+          <img src="sticker_nix.png" alt="드럼 닉스" loading="lazy">
+        </div>
+        <div class="mem-body">
+          <h3>닉스</h3>
+          <p class="sub">DRUMS · 리듬으로 증명하는 사람</p>
+          <p class="line">어디까지 할 수 있었던 건지, 증명해 보고 싶습니다.</p>
+          <p class="mtext">
+            드럼 하나만 파온 외길 인생입니다. 한참 앨범을 만들던 때도 있었습니다.
+            하지만 방향이 달라 오랜 시간이 무산으로 끝났습니다.
+            이제는 허튼 수고는 하고 싶지 않은데 — 내가 지금까지 잘해온 걸까.
+            어디까지 할 수 있었던 건지, 이번에는 끝까지 가 보고 싶습니다.
+          </p>
+          <ul class="pts">
+            <li>클래식 메탈부터 장르불문의 자작곡까지 받치는 <b>리듬</b></li>
+            <li>조용하다가 한마디로 판을 뒤집는 <b>입담</b></li>
+            <li>의외의 목소리 — 이른바 <b>‘몰래 보컬’</b></li>
+          </ul>
+          <div class="tags"><span>#리듬</span><span>#입담</span><span>#몰래보컬</span></div>
+        </div>
+      </article>
+
+      <article class="mem">
+        <div class="mem-photo">
+          <span class="idx">00 / PRODUCER</span><span class="inst">주PD</span>
+          <img src="sticker_jupd.png" alt="프로듀서 주PD" loading="lazy">
+        </div>
+        <div class="mem-body">
+          <h3>주PD</h3>
+          <p class="sub">PRODUCER · 무대 밖을 맡는 사람</p>
+          <p class="line">이 가능성에, 용기를 주고 싶다.</p>
+          <p class="mtext">
+            1,000만 원으로 시작해 3년 만에 매출 80억을 만든 사람.
+            그로부터 10년 뒤, 많은 것을 잃고서도 남은 것은 작은 새싹을 알아보는 눈이었습니다.
+            어느 무대에서 만난 세 사람의 연주에, 오래 잊고 있던 무언가가 울렸습니다.
+            그래서 이번에는 사람을 키우는 일을 하기로 했습니다.
+          </p>
+          <ul class="pts">
+            <li>무대 밖의 모든 것 — <b>기획·촬영·편집·음원·섭외</b></li>
+            <li>세 개의 사업체를 운영해 온 <b>일정의 감각</b></li>
+            <li>가이드 보컬 — 곡이 완성될 때까지 옆에서</li>
+          </ul>
+          <div class="tags"><span>#프로듀서</span><span>#판</span><span>#가이드보컬</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="invite">
+      <span class="k">OPEN CHAIR · 2027</span>
+      <h3>다음 곡의 <em>주인공</em>을 찾습니다</h3>
+      <p class="sub">우선 모집은 <b>정규 보컬</b>, 정규 건반은 <b>조건을 갖춘 분</b>을 상시로 모십니다.</p>
+      <div class="inv-grid">
+        <div>
+          <div class="inv-top"><b>정규 보컬</b><span class="inv-tag">1순위 · 우선 모집</span></div>
+          <p>먼저 <strong>객원 보컬</strong>로 함께 합주하고 무대를 맞춰 봅니다. 호흡이 잘 맞으면 <strong>정규 보컬</strong>로 합류합니다.</p>
+        </div>
+        <div>
+          <div class="inv-top"><b>정규 건반</b><span class="inv-tag dim">상시 · 조건부 모집</span></div>
+          <p>필요 시 반주 트랙을 병행하며, 아래 조건을 갖춘 정규 건반을 상시로 모십니다.</p>
+          <ul class="inv-req">
+            <li>작곡 능력, 또는 악보 채보 능력</li>
+            <li>악보를 보지 않고 외워서(암보) 대회 · 공연 소화</li>
+          </ul>
+        </div>
+      </div>
+      <div class="songset">
+        <span class="k">1월 보컬 모집곡</span>
+        <ol class="songset-list">
+          <li><span class="no">01</span><div><b>Gimme! Gimme! Gimme!</b><small>원곡 ABBA · 잉베이 말름스틴 커버</small></div><a class="p-map" href="https://www.youtube.com/watch?v=zo3pfnldlD0" target="_blank" rel="noopener noreferrer" aria-label="Gimme! Gimme! Gimme! 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+          <li><span class="no">02</span><div><b>Rising Force</b><small>잉베이 말름스틴</small></div><a class="p-map" href="https://www.youtube.com/watch?v=uCVY4Zu_kqk" target="_blank" rel="noopener noreferrer" aria-label="Rising Force 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+          <li><span class="no">03</span><div><b>Baroque and Roll</b><small>잉베이 말름스틴</small></div><a class="p-map" href="https://youtu.be/MS1HXTMjRmE" target="_blank" rel="noopener noreferrer" aria-label="Baroque and Roll 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+        </ol>
+      </div>
+      <p class="inv-line">잘하는 사람보다, 계속하고 싶은 사람을 기다립니다.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact" data-jump="member">보컬 · 건반 지원 문의 <span class="arw">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ 05 문의 ═════════ -->
+<div class="band" id="contact">
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-no"><span class="n">05</span><span class="bar"></span><span class="en">Contact</span></div>
+        <h2>함께할 무대와<br><em>파트너를 찾습니다</em></h2>
+        <p class="sec-lede">
+          공연과 행사, 브랜드 협업, 음원과 OST, 그리고 함께 연주할 사람까지.
+          아래에서 유형을 고르고 초안을 만들면 그대로 복사해 보내실 수 있습니다.
+        </p>
+      </div>
+
+      <dl class="reach">
+        <div><dt>접수</dt><dd><button type="button" class="mailcopy" data-copy="jupd.boss@gmail.com" aria-label="공식 접수 메일 jupd.boss@gmail.com 복사"><b>jupd.boss@gmail.com</b><span class="cp">복사</span></button><span class="mailtag">공식 메일</span><span class="reach-sub">유튜브 <a href="https://www.youtube.com/@JuPD_Ent" target="_blank" rel="noopener">@JuPD_Ent</a> 채널 DM·커뮤니티, 또는 이 페이지의 문의 초안</span></dd></div>
+        <div><dt>회신</dt><dd>확인 후 <b>순차 회신</b> — 일정과 조건을 함께 조율합니다</dd></div>
+        <div><dt>무대</dt><dd><b>2027년 1월 활동 시작</b> · 무대는 봄부터 가능 · 서울·수도권 기본, 그 외 협의</dd></div>
+        <div><dt>견적</dt><dd>행사 성격·곡 수·이동 거리 기준 <b>협의</b></dd></div>
+      </dl>
+
+      <div class="biz-layout">
+        <div>
+          <div class="biz-tabs" role="tablist" aria-label="문의 유형">
+            <button role="tab" id="bt1" aria-controls="bp1" aria-selected="true" data-biz="stage"><i>01</i>공연·행사 섭외</button>
+            <button role="tab" id="bt2" aria-controls="bp2" aria-selected="false" data-biz="sponsor"><i>02</i>브랜드 협업</button>
+            <button role="tab" id="bt3" aria-controls="bp3" aria-selected="false" data-biz="sync"><i>03</i>음원·OST·BGM</button>
+            <button role="tab" id="bt4" aria-controls="bp4" aria-selected="false" data-biz="member"><i>04</i>보컬·건반 합류</button>
+          </div>
+
+          <!-- 01 stage -->
+          <div class="biz-panel" role="tabpanel" id="bp1" aria-labelledby="bt1">
+            <p class="bp-lead">
+              <b>2027년 1월부터</b> 활동을 시작해, 봄부터 무대에 오릅니다. 세 사람만의 인스트루멘탈과,
+              목소리가 얹힌 편성 중에서 행사에 맞춰 고르실 수 있습니다.
+            </p>
+            <div class="offers">
+              <div class="offer">
+                <div class="ot"><b>소규모 공연장</b><span class="mono">SMALL STAGE</span></div>
+                <p>50석 안팎의 라이브 공간. 세 사람의 소리를 가장 가까이에서 들을 수 있는 자리입니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>클럽 · 라이브</b><span class="mono">CLUB / LIVE</span></div>
+                <p>네오클래시컬 메탈·인스트루멘탈 중심의 30~40분 셋. 무대가 뜨거워지는 쪽으로 짭니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>행사 · 브랜드 데이</b><span class="mono">EVENT</span></div>
+                <p>클래식 메탈·장르불문 자작곡 중심. 사내 행사·브랜드 데이·야외 무대 모두 가능합니다.</p>
+              </div>
+            </div>
+            <div class="conds">
+              <h4>함께 정하는 것</h4>
+              <ul>
+                <li>셋리스트: 인스트루멘탈 / 보컬 / 혼합 중 선택</li>
+                <li>길이: 30~40분 기본(행사·기업 20~30분), 앙코르와 연장은 협의</li>
+                <li>자체 장비(드럼·앰프·이펙터) 지참 가능 · 사운드 체크 60분</li>
+                <li>보컬 동반 여부는 일정과 곡에 따라 협의</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 02 sponsor -->
+          <div class="biz-panel" role="tabpanel" id="bp2" aria-labelledby="bt2" hidden>
+            <p class="bp-lead">
+              악기를 오래 만진 사람과, 카메라를 다루는 사람이 같은 팀에 있습니다.
+              <b>제품을 써 본 사람의 말</b>로 콘텐츠를 만듭니다. 장비·푸드·라이프스타일 모두 좋습니다.
+            </p>
+            <div class="offers">
+              <div class="offer">
+                <div class="ot"><b>악기 · 음향 장비</b><span class="mono">GEAR</span></div>
+                <p><em>유종우</em> — 톤 메이킹과 이펙터 A/B, 세팅 과정까지. 써 보고 달라진 점을 말로 설명합니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>음식 · 먹방</b><span class="mono">FOOD</span></div>
+                <p><em>정지선 · 닉스</em> — 시식과 리액션까지, 카메라 앞에서 굳지 않는 두 사람.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>라이프스타일 · 숙박</b><span class="mono">LIFE</span></div>
+                <p><em>주PD</em> — 합주실 대신 숙소에서 ‘합주 MT’. 기획부터 촬영·편집까지 한 사람이 끝까지 맡습니다.</p>
+              </div>
+            </div>
+            <div class="conds">
+              <h4>함께 드리는 것</h4>
+              <ul>
+                <li>유튜브 롱폼 1편 + 숏폼 3편 (제품 사용 장면 포함)</li>
+                <li>브랜드 가이드와 필수 멘트 반영, 원고 사전 확인</li>
+                <li>현물 협찬: 제품 1점 이상 + 왕복 배송비 / 유료 협업은 별도 협의</li>
+                <li>촬영 일정은 희망일 <b>4주 전</b>에 협의</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 03 sync -->
+          <div class="biz-panel" role="tabpanel" id="bp3" aria-labelledby="bt3" hidden>
+            <p class="bp-lead">
+              드라마·게임·영상에 쓸 음악을 만듭니다.
+              목소리가 있는 곡과 인스트루멘탈, <b>두 가지로 준비해 두었습니다.</b>
+            </p>
+            <div class="offers">
+              <div class="offer">
+                <div class="ot"><b>드라마 · 웹드라마 OST</b><span class="mono">OST</span></div>
+                <p>클래식 메탈과 다양한 장르의 보컬 곡. 장면 설명을 주시면 그에 맞춰 톤을 잡습니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>게임 · 영상 BGM</b><span class="mono">BGM</span></div>
+                <p>네오클래시컬 메탈 인스트루멘탈. 루프와 스템 단위 제공도 협의 가능합니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>맞춤 제작</b><span class="mono">CUSTOM</span></div>
+                <p>길이·분위기·레퍼런스를 주시면 새로 씁니다. 30초·60초 컷다운 포함.</p>
+              </div>
+            </div>
+            <div class="conds">
+              <h4>함께 드리는 것</h4>
+              <ul>
+                <li><b>보컬 버전</b>과 <b>인스트루멘탈 버전</b> — 한 곡에 두 파일</li>
+                <li>사용 범위: 방송·게임·광고·유튜브·행사 — 범위별 라이선스 협의</li>
+                <li>스템(악기별)·루프·컷다운 옵션</li>
+                <li>편곡 확정 후 <b>2~4주</b> 납품 (곡 난이도에 따라 협의)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 04 member -->
+          <div class="biz-panel" role="tabpanel" id="bp4" aria-labelledby="bt4" hidden>
+            <p class="bp-lead">
+              <b>정규 보컬</b> 한 자리를 <b>1순위 우선 모집</b>으로 찾습니다. 먼저 <b>객원 보컬</b>로 함께 합주하고 무대를 맞춰 본 뒤,
+              호흡이 잘 맞으면 <b>정규 보컬</b>로 합류합니다.
+            </p>
+            <div class="offers">
+              <div class="offer">
+                <div class="ot"><b>정규 보컬 · 1순위 우선 모집</b><span class="mono">VOICE · NOW</span></div>
+                <p>클래식 메탈과 다양한 장르의 보컬 곡, 파워풀하면서도 섬세한 목소리. <em>객원 보컬로 합주·무대를 먼저 맞춰 보고</em>, 호흡이 잘 맞으면 정규 보컬로 합류합니다. 한 곡부터 시작해도 좋습니다.</p>
+                <div class="songset">
+                  <span class="k">1월 보컬 모집곡</span>
+                  <ol class="songset-list">
+                    <li><span class="no">01</span><div><b>Gimme! Gimme! Gimme!</b><small>원곡 ABBA · 잉베이 말름스틴 커버</small></div><a class="p-map" href="https://www.youtube.com/watch?v=zo3pfnldlD0" target="_blank" rel="noopener noreferrer" aria-label="Gimme! Gimme! Gimme! 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+                    <li><span class="no">02</span><div><b>Rising Force</b><small>잉베이 말름스틴</small></div><a class="p-map" href="https://www.youtube.com/watch?v=uCVY4Zu_kqk" target="_blank" rel="noopener noreferrer" aria-label="Rising Force 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+                    <li><span class="no">03</span><div><b>Baroque and Roll</b><small>잉베이 말름스틴</small></div><a class="p-map" href="https://youtu.be/MS1HXTMjRmE" target="_blank" rel="noopener noreferrer" aria-label="Baroque and Roll 영상 보기 (YouTube, 새 창)">영상 보기 <span aria-hidden="true">↗</span></a></li>
+                  </ol>
+                </div>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>객원 보컬</b><span class="mono">VOICE · OPEN</span></div>
+                <p>곡마다 주인공이 바뀌는 자리입니다. <em>한 곡부터, 팀에 묶이지 않고</em> 함께할 수 있고, 정규 합류의 첫걸음이 될 수도 있습니다.</p>
+              </div>
+              <div class="offer">
+                <div class="ot"><b>정규 건반 · 상시 조건부 모집</b><span class="mono">KEYS · OPEN</span></div>
+                <p>필요 시 반주 트랙을 병행하며, 아래 두 조건을 갖춘 정규 건반을 상시로 모십니다.</p>
+              </div>
+            </div>
+            <div class="conds">
+              <h4>지원 조건</h4>
+              <ul>
+                <li><b>정규 보컬</b> · 클래식 메탈과 다양한 장르의 보컬 곡을 편하게 소화하는 음역, 합주와 무대 일정에 함께할 수 있는 분</li>
+                <li><b>정규 건반</b> · ① 작곡 능력 또는 악보 채보 능력 보유</li>
+                <li><b>정규 건반</b> · ② 악보를 보지 않고 외워서(암보) 대회·공연을 소화할 수 있는 분</li>
+                <li>무대가 있는 날(주말 낮~저녁) 함께할 수 있는 분 · 전속계약이 없는 분 우대</li>
+                <li>지원은 곡 또는 자유곡 <b>1절 영상</b>과 간단한 소개면 충분합니다</li>
+                <li>참여 방식에 따른 조건은 <b>곡·역할마다 서면</b>으로 정합니다</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tip">
+            <h4>이렇게 적어 주시면 좋습니다</h4>
+            <ul>
+              <li>희망 날짜·장소(또는 온라인 여부)와 시간대</li>
+              <li>예산 범위 — 아직 못 정하셨어도 ‘대략’이면 충분합니다</li>
+              <li>원하는 곡 수와 분위기(클래식 메탈 / 장르불문 자작곡 / 무관)</li>
+              <li>브랜드·행사라면 필수 멘트나 가이드 유무</li>
+              <li>보컬·건반 지원이라면 다룰 수 있는 곡이나 연주·가창 영상 링크</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- form -->
+        <div class="form-wrap" id="form"><span id="fForm"></span>
+          <div class="form-head">
+            <b>문의 초안 만들기</b>
+            <span class="mono" id="formTypeLabel">STAGE</span>
+          </div>
+          <div class="form-body">
+            <div class="fsel">
+              <span class="lab" id="optLabel">관심 항목</span>
+              <div class="chips" id="optChips" role="group" aria-labelledby="optLabel"></div>
+            </div>
+
+            <div class="fields">
+              <div class="field"><label for="fName">이름 · 활동명</label><input id="fName" type="text" autocomplete="name" placeholder="홍길동"></div>
+              <div class="field"><label for="fOrg">소속 (선택)</label><input id="fOrg" type="text" autocomplete="organization" placeholder="(주)○○ / 팀 ○○"></div>
+              <div class="field wide"><label for="fContact">연락처</label><input id="fContact" type="text" inputmode="text" autocomplete="email" placeholder="이메일 또는 전화번호"></div>
+              <div class="field wide"><label for="fMsg">문의 내용</label><textarea id="fMsg" placeholder="일정, 장소, 예산 범위, 원하시는 곡 수 등 편하게 적어 주세요."></textarea></div>
+            </div>
+
+            <div class="acts">
+              <button class="fbtn" type="button" id="saveBtn">초안 저장</button>
+              <button class="fbtn alt" type="button" id="copyBtn">복사하기</button>
+            </div>
+            <a class="mailbtn" id="mailBtn" href="mailto:jupd.boss@gmail.com">메일로 보내기 <span aria-hidden="true">↗</span></a>
+            <p class="mailhint">누르면 지금 적은 초안이 <b>jupd.boss@gmail.com</b> 메일 앱에 제목·본문 그대로 담겨 열립니다. (메일 앱이 열리지 않으면 초안이 클립보드에 복사돼 있어요.)</p>
+            <p class="status" id="status" role="status" aria-live="polite"></p>
+
+            <div class="receipt" id="receipt" aria-label="문의 초안 미리보기">
+              <div class="rh"><b>ENQUIRY DRAFT</b><span id="rcptNo">NO. —</span></div>
+              <pre id="rcptBody" class="empty">유형을 고르고 내용을 적으면 여기에 초안이 나타납니다.</pre>
+              <p class="rcpt-hint">복사 버튼이 동작하지 않으면 <b>위 초안을 길게 눌러</b> 직접 선택·복사해 주세요.</p>
+              <div class="rf">
+                <span class="mono" id="rcptMeta">PREVIEW · 저장 전</span>
+                <button type="button" id="rcptCopy">COPY</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="fnote-line">
+        * 이 페이지에서 만든 초안은 <b>이 기기에만</b> 저장되며, 외부로 자동 전송되지 않습니다.
+        <b>메일로 보내기 ↗</b>를 누르면 초안이 메일 앱에 담겨 열리고, 전송은 메일 앱에서 직접 해 주세요.
+        공식 접수 메일 <button type="button" class="mailcopy" data-copy="jupd.boss@gmail.com" aria-label="공식 접수 메일 jupd.boss@gmail.com 복사"><b>jupd.boss@gmail.com</b><span class="cp">복사</span></button> · 유튜브 <b>@JuPD_Ent</b> DM·커뮤니티도 같은 창구입니다.
+      </p>
+    </div>
+  </section>
+</div>
+
+<!-- ═════════ footer ═════════ -->
+<footer>
+  <div class="wrap">
+    <p class="closing">연습은 <b>방구석</b>에서,<br>이야기는 <b>무대</b>에서.</p>
+    <div class="fbrand">
+      <b>주PD엔터</b>
+      <span>BAND &amp; STORY · SEOUL</span>
+    </div>
+    <div class="fcol">
+      <span><b>베이스 정지선 · 기타 유종우 · 드럼 닉스</b> 그리고 프로듀서 주PD.</span>
+      <span>합주실 파트너 · <a href="https://naver.me/57pMd91h" target="_blank" rel="noopener noreferrer">어쿠스틱블루(Acoustic Blue)</a> — MOU 체결 · 주PD 공동 합주 지원</span>
+      <span>문의 <button type="button" class="mailcopy" data-copy="jupd.boss@gmail.com" aria-label="공식 접수 메일 jupd.boss@gmail.com 복사"><b>jupd.boss@gmail.com</b><span class="cp">복사</span></button> · <a href="https://www.youtube.com/@JuPD_Ent" target="_blank" rel="noopener">youtube.com/@JuPD_Ent</a></span>
+    </div>
+    <p class="fnote-line" style="color:var(--mute)">이 페이지는 2026년 12월 기준이며, 일정과 조건은 협의에 따라 조정됩니다.</p>
+  </div>
+</footer>
+
+<div class="mobilebar">
+  <a href="#story">우리 이야기</a>
+  <a href="#contact" class="primary">문의 초안 만들기 <span class="mono">→</span></a>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $=function(s,r){return (r||document).querySelector(s);};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+  function pad2(n){return (n<10?"0":"")+n;}
+
+  /* ── 문의 유형 ─────────────────────────────── */
+  var TYPES={
+    stage:{label:"공연·행사 섭외",en:"STAGE",opts:["소규모 공연장","클럽·라이브","행사·브랜드 데이","MT·팬미팅","기타 무대 제안"]},
+    sponsor:{label:"브랜드 협업",en:"BRAND",opts:["악기·음향 장비","음식·먹방","라이프스타일·숙박","기타 협업 제안"]},
+    sync:{label:"음원·OST·BGM",en:"SYNC",opts:["드라마·웹드라마 OST","게임 BGM","영상·광고 BGM","인스트루멘탈 라이선스","맞춤 제작"]},
+    member:{label:"보컬·건반 합류",en:"JOIN",opts:["정규 보컬 (객원 출발 가능)","객원 보컬","정규 건반","둘 다 / 아직 모름"]}
+  };
+  var storeKey=function(t){return "jupdent.enquiry."+t;};
+  var state={type:"stage"};
+
+  var optChips=$("#optChips");
+  function renderOpts(type){
+    optChips.innerHTML="";
+    TYPES[type].opts.forEach(function(o,i){
+      var id="opt-"+type+"-"+i;
+      var lab=document.createElement("label");
+      lab.className="chip";
+      lab.setAttribute("for",id);
+      var inp=document.createElement("input");
+      inp.type="checkbox"; inp.id=id; inp.value=o; inp.setAttribute("data-opt",o);
+      var sp=document.createElement("span"); sp.textContent=o;
+      lab.appendChild(inp); lab.appendChild(sp);
+      optChips.appendChild(lab);
+    });
+  }
+
+  var fields={name:$("#fName"),org:$("#fOrg"),contact:$("#fContact"),msg:$("#fMsg")};
+
+  function getChecks(){return $$('#optChips input:checked').map(function(i){return i.value;});}
+
+  function readForm(){
+    return {
+      type:state.type,
+      opts:getChecks(),
+      name:fields.name.value.trim(),
+      org:fields.org.value.trim(),
+      contact:fields.contact.value.trim(),
+      msg:fields.msg.value.trim()
+    };
+  }
+
+  function stamp(){
+    var d=new Date();
+    return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())+" "+pad2(d.getHours())+":"+pad2(d.getMinutes());
+  }
+
+  function receiptNo(type){
+    var d=new Date();
+    return "JD-"+TYPES[type].en.slice(0,2)+"-"+d.getFullYear().toString().slice(2)+pad2(d.getMonth()+1)+pad2(d.getDate())+"-"+Math.floor(100+Math.random()*900);
+  }
+
+  function buildText(d,no,when){
+    var T=TYPES[d.type];
+    var L=[];
+    L.push("[주PD엔터 · "+T.label+" 문의]");
+    L.push("");
+    L.push("· 유형 : "+T.label);
+    L.push("· 관심 : "+(d.opts.length?d.opts.join(" / "):"—"));
+    L.push("· 이름 : "+(d.name||"—")+(d.org?" ("+d.org+")":""));
+    L.push("· 연락처 : "+(d.contact||"—"));
+    L.push("· 내용 : "+(d.msg||"—"));
+    L.push("");
+    L.push("— 주PD엔터 · 서울 · 2027년 1월부터 활동을 시작합니다");
+    L.push((no?"NO. "+no+" · ":"")+when);
+    return L.join("\n");
+  }
+
+  /* ── 메일로 보내기(mailto:) ───────────────── */
+  var MAIL_ADDR="jupd.boss@gmail.com";
+  function mailHref(d,no){
+    var T=TYPES[d.type];
+    var subject="[주PD엔터 · "+T.label+" 문의]";
+    var url="mailto:"+MAIL_ADDR+"?subject="+encodeURIComponent(subject);
+    var touched=d.opts.length||d.name||d.contact||d.msg;
+    if(touched){
+      var full=buildText(d,no||lastNo,"작성 "+stamp());
+      var cut=full.indexOf("\n\n");
+      var body=cut>-1?full.slice(cut+2):full;
+      url+="&body="+encodeURIComponent(body);
+    }
+    return url;
+  }
+  function updateMailBtn(){
+    var a=$("#mailBtn");
+    if(a) a.setAttribute("href",mailHref(readForm(),lastNo));
+  }
+
+  var lastNo=null;
+  function renderReceipt(no){
+    var d=readForm();
+    var body=$("#rcptBody");
+    var touched=d.opts.length||d.name||d.contact||d.msg;
+    if(!touched){
+      body.textContent="유형을 고르고 내용을 적으면 여기에 초안이 나타납니다.";
+      body.classList.add("empty");
+      $("#rcptNo").textContent="NO. —";
+      $("#rcptMeta").textContent="PREVIEW · 저장 전";
+      updateMailBtn();
+      return;
+    }
+    body.classList.remove("empty");
+    body.textContent=buildText(d,no||lastNo,"작성 "+stamp());
+    $("#rcptNo").textContent="NO. "+(no||lastNo||"—");
+    $("#rcptMeta").textContent=(no?"저장됨 · ":"PREVIEW · ")+stamp();
+    updateMailBtn();
+  }
+
+  function setStatus(msg,kind){
+    var el=$("#status");
+    el.className="status"+(kind?" "+kind:"");
+    el.textContent=msg;
+  }
+
+  function save(silent){
+    var d=readForm();
+    if(!d.name||!d.contact){
+      if(!silent) setStatus("이름과 연락처를 먼저 적어 주세요. (초안을 받아볼 곳이 필요합니다)","warn");
+      return false;
+    }
+    lastNo=lastNo||receiptNo(d.type);
+    var payload=Object.assign({},d,{savedAt:stamp(),no:lastNo});
+    try{
+      localStorage.setItem(storeKey(d.type),JSON.stringify(payload));
+      if(!silent) setStatus(TYPES[d.type].label+" 초안을 저장했습니다 · "+payload.savedAt,"ok");
+    }catch(e){
+      if(!silent) setStatus("이 화면에서는 저장이 막혀 있습니다. ‘복사하기’로 초안을 가져가 주세요.","warn");
+      return false;
+    }
+    renderReceipt(lastNo);
+    return true;
+  }
+
+  function load(type){
+    lastNo=null;
+    var raw=null;
+    try{raw=localStorage.getItem(storeKey(type));}catch(e){}
+    var data=null;
+    if(raw){ try{data=JSON.parse(raw);}catch(e){data=null;} }
+    fields.name.value=data&&data.name||"";
+    fields.org.value=data&&data.org||"";
+    fields.contact.value=data&&data.contact||"";
+    fields.msg.value=data&&data.msg||"";
+    if(data&&data.no) lastNo=data.no;
+    var opts=(data&&data.opts)||[];
+    $$('#optChips input').forEach(function(i){
+      i.checked=opts.indexOf(i.value)>-1;
+      var lab=i.parentNode;
+      if(lab&&lab.classList) lab.classList.toggle("on",i.checked);
+    });
+    if(data){
+      renderReceipt(data.no);
+      setStatus("저장된 초안을 불러왔습니다 · "+(data.savedAt||""),"");
+    }else{
+      setStatus("","");
+      renderReceipt(null);
+    }
+  }
+
+  function switchType(type,noScroll){
+    if(state.type!==type){
+      var cur=readForm();
+      if(cur.name&&cur.contact) save(true);
+    }
+    state.type=type;
+    $("#formTypeLabel").textContent=TYPES[type].en;
+    renderOpts(type);
+    $$(".biz-tabs button").forEach(function(b){
+      var on=b.getAttribute("data-biz")===type;
+      b.setAttribute("aria-selected",on?"true":"false");
+      document.getElementById(b.getAttribute("aria-controls")).hidden=!on;
+    });
+    try{sessionStorage.setItem("jupdent.enquiry.type",type);}catch(e){}
+    load(type);
+    if(!noScroll&&window.innerWidth<900){
+      var f=$("#form");
+      if(f&&f.getBoundingClientRect().top>window.innerHeight-60){
+        f.scrollIntoView({behavior:"smooth",block:"start"});
+      }
+    }
+  }
+
+  var bBtns=$$(".biz-tabs button");
+  bBtns.forEach(function(b){
+    b.addEventListener("click",function(){switchType(b.getAttribute("data-biz"));});
+    b.addEventListener("keydown",function(e){
+      var i=bBtns.indexOf(b);
+      var n=null;
+      if(e.key==="ArrowRight") n=(i+1)%bBtns.length;
+      if(e.key==="ArrowLeft") n=(i+bBtns.length-1)%bBtns.length;
+      if(n!==null){e.preventDefault();var nb=bBtns[n];nb.focus();switchType(nb.getAttribute("data-biz"),true);}
+    });
+  });
+
+  /* 지원 CTA → 해당 탭으로 */
+  $$("[data-jump]").forEach(function(a){
+    a.addEventListener("click",function(e){
+      var t=a.getAttribute("data-jump");
+      if(!TYPES[t]) return;
+      e.preventDefault();
+      switchType(t,true);
+      var el=document.getElementById("contact");
+      if(el) el.scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  });
+
+  var initType="stage";
+  try{
+    var savedType=sessionStorage.getItem("jupdent.enquiry.type");
+    if(savedType&&TYPES[savedType]) initType=savedType;
+  }catch(e){}
+  switchType(initType,true);
+
+  /* ── 미리보기 + 자동 저장 ─────────────────── */
+  var autosaveTimer=null;
+  function onEdit(){
+    renderReceipt(null);
+    setStatus("","");
+    if(autosaveTimer) clearTimeout(autosaveTimer);
+    autosaveTimer=setTimeout(function(){
+      var d=readForm();
+      if(d.name&&d.contact){ if(save(true)) setStatus("자동 저장됨 · "+stamp(),""); }
+    },900);
+  }
+  Object.keys(fields).forEach(function(k){
+    fields[k].addEventListener("input",onEdit);
+    fields[k].addEventListener("change",onEdit);
+  });
+  optChips.addEventListener("change",function(e){
+    var t=e.target;
+    var lab=t&&t.parentNode;
+    if(lab&&lab.classList&&lab.classList.contains("chip")) lab.classList.toggle("on",!!t.checked);
+    onEdit();
+  });
+
+  /* ── 복사 ─────────────────────────────────── */
+  function selectReceipt(){
+    try{
+      var pre=$("#rcptBody");
+      var rng=document.createRange(); rng.selectNodeContents(pre);
+      var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(rng);
+    }catch(e){}
+  }
+  function copyText(text,btnEl,okMsg){
+    function done(ok){
+      if(ok){ setStatus(okMsg||"복사했습니다. 원하는 창구에 붙여넣어 주세요.","ok"); }
+      else{
+        setStatus("복사가 막혔습니다. 초안을 길게 눌러 직접 복사해 주세요.","warn");
+        selectReceipt();
+      }
+      if(btnEl){
+        var t=btnEl.textContent;
+        btnEl.textContent=ok?"COPIED":"—";
+        setTimeout(function(){btnEl.textContent=t;},1400);
+      }
+    }
+    var ok=false;
+    try{
+      var ta=document.createElement("textarea");
+      ta.value=text; ta.setAttribute("readonly","");
+      ta.style.position="fixed"; ta.style.top="-1000px"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      ok=document.execCommand("copy");
+      document.body.removeChild(ta);
+    }catch(e){ ok=false; }
+    done(ok);
+  }
+
+  /* ── 메일 주소 복사 + 토스트 ─────────────── */
+  var toastEl=$("#toast"), toastTimer=null;
+  function toast(html){
+    if(!toastEl) return;
+    toastEl.innerHTML=html;
+    toastEl.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove("show");},2200);
+  }
+  function copyPlain(text,done){
+    var ok=false;
+    try{
+      var ta=document.createElement("textarea");
+      ta.value=text; ta.setAttribute("readonly","");
+      ta.style.position="fixed"; ta.style.top="-1000px"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      ok=document.execCommand("copy");
+      document.body.removeChild(ta);
+    }catch(e){ ok=false; }
+    done(ok);
+  }
+  $$("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var val=btn.getAttribute("data-copy");
+      copyPlain(val,function(ok){
+        if(ok){
+          toast("<b>복사됐어요</b> · "+val);
+          btn.classList.add("done");
+          var cp=btn.querySelector(".cp");
+          if(cp){
+            cp.textContent="복사됨";
+            setTimeout(function(){cp.textContent="복사"; btn.classList.remove("done");},1600);
+          }
+        }else{
+          toast("복사가 막혔어요 · 주소를 길게 눌러 직접 복사해 주세요.");
+        }
+      });
+    });
+  });
+
+  /* ── 메일로 보내기 클릭 ─────────────────── */
+  var mailBtnEl=$("#mailBtn");
+  if(mailBtnEl){
+    mailBtnEl.addEventListener("click",function(){
+      var d=readForm();
+      var touched=d.opts.length||d.name||d.contact||d.msg;
+      if(touched&&d.name&&d.contact) save(true);
+      updateMailBtn();
+      /* 메일 앱이 바로 열리지 않는 화면을 위해 초안을 클립보드에도 함께 복사해 둔다 */
+      var draft=touched?buildText(d,lastNo,"작성 "+stamp()):"";
+      copyPlain(draft||MAIL_ADDR,function(ok){
+        if(ok) toast(touched?("<b>초안을 복사했어요</b> · 메일 앱이 안 열리면 그대로 붙여넣어 주세요"):("<b>복사됐어요</b> · "+MAIL_ADDR));
+      });
+    });
+  }
+
+  $("#saveBtn").addEventListener("click",function(){ save(false); });
+  $("#copyBtn").addEventListener("click",function(){
+    var d=readForm();
+    var touched=d.opts.length||d.name||d.contact||d.msg;
+    if(!touched){ setStatus("먼저 관심 항목이나 내용을 적어 주세요.","warn"); return; }
+    if(d.name&&d.contact) save(true);
+    copyText(buildText(d,lastNo,"작성 "+stamp()),null,"초안을 복사했습니다. 붙여넣어 보내 주세요.");
+  });
+  $("#rcptCopy").addEventListener("click",function(){
+    var text=$("#rcptBody").textContent;
+    if($("#rcptBody").classList.contains("empty")){ setStatus("아직 초안이 없습니다.","warn"); return; }
+    copyText(text,this,"초안을 복사했습니다.");
+  });
+
+  /* ── nav 표시 ─────────────────────────────── */
+  var links=$$(".nav a");
+  var map={};
+  links.forEach(function(a){ var id=a.getAttribute("href").slice(1); map[id]=a; });
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove("on");});
+          var a=map[en.target.id];
+          if(a) a.classList.add("on");
+        }
+      });
+    },{rootMargin:"-45% 0px -50% 0px"});
+    ["story","sound","season","members","contact"].forEach(function(id){
+      var el=document.getElementById(id); if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
